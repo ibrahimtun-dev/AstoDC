@@ -1,0 +1,17 @@
+{
+  "name": "discord-registration-bot",
+  "version": "1.0.0",
+  "description": "A Discord registration bot using discord.js v14",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0"
+  },
+  "engines": {
+    "node": ">=16.9.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
